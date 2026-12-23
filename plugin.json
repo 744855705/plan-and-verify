@@ -1,0 +1,14 @@
+{
+  "name": "plan-and-verify",
+  "displayName": "Plan & Verify · 规划拆包与验收",
+  "version": "0.1.0",
+  "description": "High-leverage architect-executor workflow: decompose requirements into zero-ambiguity task specs and immutable acceptance judges for low-cost coding executors, rescue blockers with minimal tokens, and independently verify deliveries.",
+  "homepage": "https://github.com/744855705/plan-and-verify",
+  "repository": "https://github.com/744855705/plan-and-verify",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我拆解这个需求，产出高精度 TASK.md、不可改验收脚本和可复制派发提示词",
+    "外部执行器触发熔断，这是它的交接卡/报错，帮我定位根因并出 PATCH.md",
+    "外部执行器已完成 .tasks/ 下的任务，帮我独立复跑验收、核对护栏与核心 diff"
+  ]
+}
